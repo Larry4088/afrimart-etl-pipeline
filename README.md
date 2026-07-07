@@ -50,7 +50,7 @@ afrimart-etl-pipeline/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/afrimart-etl-pipeline.git
+git clone https://github.com/Larry4088/afrimart-etl-pipeline.git
 ```
 
 2. Navigate into the project
